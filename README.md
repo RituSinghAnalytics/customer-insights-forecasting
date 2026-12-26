@@ -63,7 +63,7 @@ Forecast for Dec 2026 to May 2027: 1.346B, 1.369B, 1.340B, 1.407B, 1.415B, 1.453
 
 ## Dashboard
 
-Power BI file: `Dashboard/CustomerInsights_Dashboard.pbix` (PDF export: `Dashboard/CustomerInsights_Dashboard.pdf`).
+Dashboard PDF export: `Dashboard/CustomerInsights_Dashboard.pdf`).
 
 **Overview**
 ![Overview](Images/overview.jpeg)
@@ -81,10 +81,10 @@ Power BI file: `Dashboard/CustomerInsights_Dashboard.pbix` (PDF export: `Dashboa
 
 ```
 CustomerInsights/
-├── Dashboard/   Power BI file and PDF export
+├── Dashboard/   PDF export of the dashboard
 ├── Data/        monthly_sales.csv, revenue_forecast.csv
 ├── Images/      dashboard screenshots and forecast charts
-├── Notebook/    Python scripts (check_csv.py, explore_sales.py, forecast_revenue.py)
+├── Notebooks/    Python scripts (check_csv.py, explore_sales.py, forecast_revenue.py)
 ├── SQL/         01 to 12 scripts, run in order
 └── README.md
 ```
@@ -93,5 +93,4 @@ CustomerInsights/
 
 1. Run the scripts in `SQL/` in numeric order (01 to 12) on SQL Server. Script 12 checks the results against the expected counts.
 2. Export `dw.vw_monthly_sales` to `Data/monthly_sales.csv`.
-3. Run `Notebook/forecast_revenue.py` to generate `Data/revenue_forecast.csv`.
-4. Open the `.pbix` in Power BI Desktop.
+3. Run `Notebooks/forecast_revenue.py` to generate `Data/revenue_forecast.csv`.
