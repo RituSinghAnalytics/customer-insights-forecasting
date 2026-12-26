@@ -45,7 +45,7 @@ Warehouse load: 1,999,601 fact rows, 399 quarantined rows, and zero orphan keys.
 
 Customers are scored 1 to 5 on recency, frequency and monetary value, then grouped into six segments: Champions, Loyal Customers, New / Promising, At Risk, Lost / Hibernating, and Needs Attention.
 
-The At Risk segment has about 10,851 customers (~22%) and about 9.3bn in historical revenue (illustrative).
+The At Risk segment has about 10.8K customers (~22%) and about 9.3bn in historical revenue (illustrative).
 
 ## Revenue forecast
 
@@ -63,7 +63,7 @@ Forecast for Dec 2026 to May 2027: 1.346B, 1.369B, 1.340B, 1.407B, 1.415B, 1.453
 
 ## Dashboard
 
-Dashboard PDF export: `Dashboard/CustomerInsights_Dashboard.pdf`).
+Dashboard PDF export: `Dashboard/CustomerInsights_Dashboard.pdf`.
 
 **Overview**
 ![Overview](Images/overview.jpeg)
