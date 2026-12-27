@@ -65,6 +65,10 @@ Forecast for Dec 2026 to May 2027: 1.346B, 1.369B, 1.340B, 1.407B, 1.415B, 1.453
 
 Dashboard PDF export: `Dashboard/CustomerInsights_Dashboard.pdf`.
 
+## DAX Measures
+
+The Power BI dashboard uses four core DAX measures on the `dw.vw_fact_sales` view: Total Revenue, Total Profit, Total Orders and Profit Margin %. Formulas and explanations are in [DAX/measures.md](DAX/measures.md).
+
 **Overview**
 ![Overview](Images/overview.jpeg)
 
@@ -84,8 +88,9 @@ CustomerInsights/
 ├── Dashboard/   PDF export of the dashboard
 ├── Data/        monthly_sales.csv, revenue_forecast.csv
 ├── Images/      dashboard screenshots and forecast charts
-├── Notebooks/    Python scripts (check_csv.py, explore_sales.py, forecast_revenue.py)
+├── Notebooks/   Python scripts (check_csv.py, explore_sales.py, forecast_revenue.py)
 ├── SQL/         01 to 12 scripts, run in order
+├── DAX/         Power BI DAX measures
 └── README.md
 ```
 
